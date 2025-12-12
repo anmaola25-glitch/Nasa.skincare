@@ -1,0 +1,9 @@
+<!-- assets/product4.svg -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" width="640" height="360">
+  <rect width="640" height="360" rx="16" fill="#fff" stroke="#eefaf3"/>
+  <g transform="translate(24,24)">
+    <rect width="200" height="160" rx="12" fill="#e8fff2"/>
+    <rect x="232" y="18" width="360" height="120" rx="12" fill="#fff"/>
+    <rect x="232" y="152" width="360" height="160" rx="12" fill="#fff"/>
+  </g>
+</svg>
